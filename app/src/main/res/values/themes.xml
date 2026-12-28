@@ -6,4 +6,9 @@
     </style>
 
     <style name="Theme.Figma_collaboration" parent="Base.Theme.Figma_collaboration" />
+
+    <style name="HyperMartCartCircle">
+        <item name="cornerFamily">rounded</item>
+        <item name="cornerSize">50%</item>
+    </style>
 </resources>

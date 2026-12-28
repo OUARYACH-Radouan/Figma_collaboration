@@ -5,15 +5,12 @@ import android.os.Bundle
 import android.text.SpannableString
 import android.text.Spanned
 import android.text.style.ForegroundColorSpan
-import androidx.activity.enableEdgeToEdge
-import androidx.appcompat.app.AppCompatActivity
+import com.google.android.material.button.MaterialButton
 import com.google.android.material.textview.MaterialTextView
 
-class MainActivity : AppCompatActivity() {
+class MainActivity : HyperMartActivity(R.layout.home_activity) {
     override fun onCreate(savedInstanceState: Bundle?) {
         super.onCreate(savedInstanceState)
-        enableEdgeToEdge()
-        setContentView(R.layout.home_activity)
 
         val logo = findViewById<MaterialTextView>(R.id.tvLogo)
         val txtlogo = SpannableString("HyperMart")
@@ -32,7 +29,9 @@ class MainActivity : AppCompatActivity() {
 
         logo.text = txtlogo
 
-
+        findViewById<MaterialButton>(R.id.btnCart).setOnClickListener {
+            openCart()
+        }
 
     }
 }

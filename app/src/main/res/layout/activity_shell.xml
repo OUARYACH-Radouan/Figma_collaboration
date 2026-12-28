@@ -1,0 +1,117 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/screen_shell"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <FrameLayout
+        android:id="@+id/screen_content"
+        android:layout_width="0dp"
+        android:layout_height="0dp"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintBottom_toTopOf="@id/cart_container"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent" />
+
+    <!-- Bottom navigation -->
+    <LinearLayout
+        android:id="@+id/hm_nav_bar"
+        android:layout_width="0dp"
+        android:layout_height="86dp"
+        android:orientation="horizontal"
+        android:gravity="center_vertical"
+        android:paddingHorizontal="6dp"
+        android:background="@color/hm_surface"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent">
+        <ImageButton
+            android:id="@+id/hm_nav_home"
+            android:layout_width="0dp"
+            android:layout_weight="1"
+            android:layout_height="56dp"
+            android:padding="17dp"
+            android:src="@drawable/hm_ic_home"
+            android:background="?attr/selectableItemBackgroundBorderless"
+            android:contentDescription="@string/hm_home" />
+
+        <ImageButton
+            android:id="@+id/hm_nav_categories"
+            android:layout_width="0dp"
+            android:layout_weight="1"
+            android:layout_height="56dp"
+            android:padding="17dp"
+            android:src="@drawable/hm_ic_grid"
+            android:background="?attr/selectableItemBackgroundBorderless"
+            android:contentDescription="@string/hm_categories" />
+
+        <View
+            android:layout_width="0dp"
+            android:layout_weight="1"
+            android:layout_height="56dp" />
+
+        <ImageButton
+            android:id="@+id/hm_nav_favorites"
+            android:layout_width="0dp"
+            android:layout_weight="1"
+            android:layout_height="56dp"
+            android:padding="17dp"
+            android:src="@drawable/hm_ic_heart"
+            android:background="?attr/selectableItemBackgroundBorderless"
+            android:contentDescription="@string/hm_favorites" />
+
+        <ImageButton
+            android:id="@+id/hm_nav_profile"
+            android:layout_width="0dp"
+            android:layout_weight="1"
+            android:layout_height="56dp"
+            android:padding="17dp"
+            android:src="@drawable/hm_ic_account"
+            android:background="?attr/selectableItemBackgroundBorderless"
+            android:contentDescription="@string/hm_profile" />
+    </LinearLayout>
+
+    <!-- Cart button and item count -->
+    <FrameLayout
+        android:id="@+id/cart_container"
+        android:layout_width="76dp"
+        android:layout_height="76dp"
+        android:background="@drawable/hm_cart_ring"
+        android:elevation="7dp"
+        android:padding="5dp"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintBottom_toBottomOf="@id/hm_nav_bar"
+        android:layout_marginBottom="46dp">
+        <com.google.android.material.floatingactionbutton.FloatingActionButton
+            android:id="@+id/hm_cart"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:contentDescription="@string/hm_cart"
+            android:src="@drawable/hm_ic_cart"
+            app:fabCustomSize="66dp"
+            app:maxImageSize="28dp"
+            app:backgroundTint="@color/hm_orange"
+            app:shapeAppearanceOverlay="@style/HyperMartCartCircle"
+            app:tint="@color/hm_white"
+            app:elevation="0dp"
+            app:useCompatPadding="false" />
+
+        <TextView
+            android:id="@+id/hm_cart_count"
+            android:layout_width="21dp"
+            android:layout_height="21dp"
+            android:layout_gravity="top|end"
+            android:layout_marginTop="9dp"
+            android:layout_marginEnd="11dp"
+            android:translationZ="16dp"
+            android:gravity="center"
+            android:textColor="@color/hm_white"
+            android:background="@drawable/hm_cart_dot"
+            android:textSize="10sp"
+            android:textStyle="bold"
+            android:text="@string/hm_qty" />
+    </FrameLayout>
+</androidx.constraintlayout.widget.ConstraintLayout>
