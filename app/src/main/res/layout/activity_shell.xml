@@ -15,6 +15,15 @@
         app:layout_constraintStart_toStartOf="parent"
         app:layout_constraintEnd_toEndOf="parent" />
 
+    <!-- Divider line above navigation bar -->
+    <View
+        android:layout_width="0dp"
+        android:layout_height="1dp"
+        android:background="#EEEEEE"
+        app:layout_constraintBottom_toTopOf="@id/hm_nav_bar"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent" />
+
     <!-- Bottom navigation -->
     <LinearLayout
         android:id="@+id/hm_nav_bar"
@@ -23,7 +32,7 @@
         android:orientation="horizontal"
         android:gravity="center_vertical"
         android:paddingHorizontal="6dp"
-        android:background="@color/hm_surface"
+        android:background="@color/hm_white"
         app:layout_constraintBottom_toBottomOf="parent"
         app:layout_constraintStart_toStartOf="parent"
         app:layout_constraintEnd_toEndOf="parent">
@@ -79,7 +88,8 @@
         android:layout_width="76dp"
         android:layout_height="76dp"
         android:background="@drawable/hm_cart_ring"
-        android:elevation="7dp"
+        android:outlineProvider="background"
+        android:elevation="4dp"
         android:padding="5dp"
         app:layout_constraintStart_toStartOf="parent"
         app:layout_constraintEnd_toEndOf="parent"

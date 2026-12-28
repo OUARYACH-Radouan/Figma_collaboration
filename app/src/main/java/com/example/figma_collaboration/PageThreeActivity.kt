@@ -14,7 +14,7 @@ class PageThreeActivity : HyperMartActivity(R.layout.activity_page_three) {
 
     override fun onCreate(savedInstanceState: Bundle?) {
         super.onCreate(savedInstanceState)
-        findViewById<View>(R.id.screen_shell).setBackgroundResource(R.color.hm_surface)
+        findViewById<View>(R.id.screen_shell).setBackgroundResource(R.color.hm_white)
         washerCards = listOf(
             findViewById(R.id.hm_washer_card),
             findViewById(R.id.hm_washer_card_copy)

@@ -29,9 +29,6 @@ class MainActivity : HyperMartActivity(R.layout.home_activity) {
 
         logo.text = txtlogo
 
-        findViewById<MaterialButton>(R.id.btnCart).setOnClickListener {
-            openCart()
-        }
 
     }
 }

@@ -40,14 +40,6 @@
             android:background="@android:color/transparent"
             android:dropDownWidth="130dp"/>
 
-        <com.google.android.material.button.MaterialButton
-            android:id="@+id/btnCart"
-            style="@style/Widget.Material3.Button.IconButton"
-            android:layout_width="48dp"
-            android:layout_height="48dp"
-            android:contentDescription="@string/hm_cart"
-            app:icon="@drawable/hm_ic_cart"
-            app:iconTint="@color/hm_orange" />
 
         <com.google.android.material.button.MaterialButton
             android:id="@+id/btnNotification"
@@ -70,8 +62,6 @@
 
 
     </LinearLayout>
-
-
 
     <LinearLayout
         android:id="@+id/localisation"
@@ -210,6 +200,74 @@
         </com.google.android.material.card.MaterialCardView>
 
     </LinearLayout>
+
+
+    <ScrollView
+        android:id="@+id/banners"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        app:layout_constraintTop_toBottomOf="@id/search"
+        android:padding="16dp"
+        android:orientation="horizontal">
+
+        <com.google.android.material.card.MaterialCardView
+            android:id="@+id/promoBanner"
+            android:layout_width="match_parent"
+            android:layout_height="90dp"
+            app:cardCornerRadius="18dp"
+            app:cardElevation="0dp"
+            app:cardBackgroundColor="#1A000000"
+            app:strokeWidth="0dp">
+
+            <FrameLayout
+                android:layout_width="match_parent"
+                android:layout_height="match_parent">
+
+                <ImageView
+                    android:layout_width="match_parent"
+                    android:layout_height="match_parent"
+                    android:src="@drawable/cardpromo"
+                    android:scaleType="centerCrop"
+                    android:adjustViewBounds="true" />
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="match_parent"
+                    android:orientation="vertical"
+                    android:gravity="center_vertical"
+                    android:layout_marginStart="12dp">
+
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="Happy Weekend"
+                        android:textColor="#000"
+                        android:textSize="14sp" />
+
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="25% OFF"
+                        android:textColor="#000"
+                        android:textSize="27sp"
+                        android:textStyle="bold"/>
+
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="For all menus"
+                        android:textColor="#61000000"
+                        android:textSize="12sp"
+                        android:textStyle="bold"/>
+
+                </LinearLayout>
+
+            </FrameLayout>
+
+        </com.google.android.material.card.MaterialCardView>
+
+    </ScrollView>
+
 
 
 
