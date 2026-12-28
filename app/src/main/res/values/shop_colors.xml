@@ -1,0 +1,13 @@
+<resources>
+    <color name="ink">#272D30</color>
+    <color name="paper">#FFFFFF</color>
+    <color name="aqua">#45B6B4</color>
+    <color name="aqua_dark">#087D78</color>
+    <color name="rose">#ED7378</color>
+    <color name="orange">#FFA858</color>
+    <color name="orange_dark">#AE550C</color>
+    <color name="gold">#FFAC08</color>
+    <color name="line">#EEEEEE</color>
+    <color name="frost">#F7F7F7</color>
+    <color name="muted">#BDBFC3</color>
+</resources>
