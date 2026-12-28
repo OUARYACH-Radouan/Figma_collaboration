@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="hm_chair_name">Moder Chair</string>
+    <string name="hm_washer_name">LG washing machine</string>
+    <string name="hm_chair_price">₹ 3599</string>
+    <string name="hm_washer_price">₹ 45,999</string>
+    <string name="hm_rating">4.8</string>
+    <string name="hm_add_cart">Add to cart</string>
+    <string name="hm_minus">−</string>
+    <string name="hm_plus">+</string>
+    <string name="hm_top_brands">Top Brands</string>
+    <string name="hm_beauty_deals">Exclusive Beauty Deals</string>
+    <string name="hm_home">Home</string>
+    <string name="hm_categories">Categories</string>
+    <string name="hm_cart">Cart</string>
+    <string name="hm_favorites">Favorites</string>
+    <string name="hm_profile">Profile</string>
+    <string name="hm_view_all">View all</string>
+    <string name="hm_fav_chair">Favorite chair</string>
+    <string name="hm_fav_washer">Favorite washing machine</string>
+    <string name="hm_qty">2</string>
+    <string name="hm_zero">0</string>
+    <string name="hm_deal_10">Upto\n10% OFF</string>
+    <string name="hm_deal_20">Upto\n20% OFF</string>
+    <string name="hm_deal_15">Upto\n15% OFF</string>
+    <string name="hm_deal_5">Upto\n5% OFF</string>
+    <string name="hm_deal_60">Upto\n60% OFF</string>
+    <string name="hm_deal_clinique">Upto\n20% OFF</string>
+    <string name="hm_hollister_name">Hollister</string>
+    <string name="hm_chanel_name">Chanel</string>
+    <string name="hm_prada_name">Prada</string>
+    <string name="hm_givenchy_name">Givenchy</string>
+    <string name="hm_revlon_name">Revlon</string>
+    <string name="hm_lakme_name">Lakmé</string>
+    <string name="hm_garnier_name">Garnier</string>
+    <string name="hm_maybelline_name">Maybelline</string>
+    <string name="hm_clinique_name">Clinique</string>
+    <string name="hm_sugar_name">Sugar</string>
+</resources>

@@ -1,0 +1,491 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout
+    xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/hm_root" android:layout_width="match_parent" android:layout_height="match_parent"
+    android:background="@color/hm_white" tools:context=".PageThreeActivity">
+
+    <androidx.constraintlayout.widget.ConstraintLayout android:id="@+id/hm_surface"
+        android:layout_width="0dp" android:layout_height="0dp"
+        app:layout_constraintStart_toStartOf="parent" app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintTop_toTopOf="parent" app:layout_constraintBottom_toBottomOf="parent">
+
+        <androidx.core.widget.NestedScrollView android:id="@+id/hm_scroll"
+            android:layout_width="0dp" android:layout_height="0dp" android:fillViewport="false" android:clipToPadding="false"
+            android:paddingTop="20dp" android:paddingBottom="8dp" android:scrollbars="none"
+            app:layout_constraintTop_toTopOf="parent" app:layout_constraintBottom_toBottomOf="parent"
+            app:layout_constraintStart_toStartOf="parent" app:layout_constraintEnd_toEndOf="parent">
+            <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical"
+                android:paddingStart="20dp" android:paddingEnd="20dp">
+                <HorizontalScrollView
+                    android:id="@+id/hm_product_scroll"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:scrollbars="none">
+
+                    <LinearLayout
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:orientation="horizontal">
+
+                        <com.google.android.material.card.MaterialCardView android:layout_width="180dp"
+        android:layout_height="wrap_content" android:layout_marginEnd="12dp" app:cardCornerRadius="15dp"
+        app:cardElevation="0dp" app:cardBackgroundColor="@color/hm_card" app:strokeColor="@color/hm_image_bg" app:strokeWidth="1dp">
+
+                            <LinearLayout
+                                android:layout_width="match_parent"
+                                android:layout_height="wrap_content"
+                                android:orientation="vertical"
+                                android:padding="8dp">
+
+                                <FrameLayout
+                                    android:layout_width="match_parent"
+                                    android:layout_height="136dp"
+                                    android:background="@drawable/hm_image_background">
+
+                                    <ImageView
+                                        android:layout_width="match_parent"
+                                        android:layout_height="match_parent"
+                                        android:layout_margin="12dp"
+                                        android:contentDescription="@string/hm_chair_name"
+                                        android:scaleType="fitCenter"
+                                        android:src="@drawable/hm_chair" />
+
+                                    <ImageButton
+                                        android:id="@+id/hm_fav_chair"
+                                        android:layout_width="30dp"
+                                        android:layout_height="30dp"
+                                        android:layout_gravity="top|start"
+                                        android:background="?attr/selectableItemBackgroundBorderless"
+                                        android:contentDescription="@string/hm_fav_chair"
+                                        android:padding="7dp"
+                                        android:src="@drawable/hm_ic_favorite" />
+                                </FrameLayout>
+
+                                <TextView
+                                    android:layout_width="match_parent"
+                                    android:layout_height="wrap_content"
+                                    android:layout_marginTop="8dp"
+                                    android:ellipsize="end"
+                                    android:gravity="center"
+                                    android:maxLines="1"
+                                    android:text="@string/hm_chair_name"
+                                    android:textColor="@color/hm_text"
+                                    android:textSize="13sp" />
+
+                                <LinearLayout
+                                    android:layout_width="match_parent"
+                                    android:layout_height="wrap_content"
+                                    android:layout_marginTop="10dp"
+                                    android:gravity="center_vertical"
+                                    android:orientation="horizontal">
+
+                                    <TextView
+                                        android:layout_width="0dp"
+                                        android:layout_height="wrap_content"
+                                        android:layout_weight="1"
+                                        android:text="@string/hm_chair_price"
+                                        android:textColor="@color/hm_black"
+                                        android:textSize="14sp"
+                                        android:textStyle="bold" />
+
+                                    <TextView
+                                        android:layout_width="wrap_content"
+                                        android:layout_height="wrap_content"
+                                        android:text="@string/hm_rating"
+                                        android:textColor="@color/hm_pink"
+                                        android:textSize="11sp" />
+
+                                    <ImageView
+                                        android:layout_width="16dp"
+                                        android:layout_height="16dp"
+                                        android:layout_marginStart="4dp"
+                                        android:contentDescription="@null"
+                                        android:src="@drawable/hm_ic_star" />
+                                </LinearLayout>
+
+                                <com.google.android.material.button.MaterialButton
+                                    android:id="@+id/hm_add_chair"
+                                    android:layout_width="match_parent"
+                                    android:layout_height="42dp"
+                                    android:layout_marginTop="12dp"
+                                    android:insetTop="0dp"
+                                    android:insetBottom="0dp"
+                                    android:text="@string/hm_add_cart"
+                                    android:textAllCaps="false"
+                                    android:textColor="@color/hm_orange"
+                                    android:textSize="13sp"
+                                    app:backgroundTint="@color/hm_white"
+                                    app:cornerRadius="12dp"
+                                    app:strokeColor="@color/hm_orange"
+                                    app:strokeWidth="1dp" />
+                            </LinearLayout>
+    </com.google.android.material.card.MaterialCardView>
+
+                        <include
+                            android:id="@+id/hm_washer_card"
+                            layout="@layout/item_hm_washer"
+                            android:layout_width="180dp"
+                            android:layout_height="wrap_content"
+                            android:layout_marginEnd="12dp" />
+
+                        <include
+                            android:id="@+id/hm_washer_card_copy"
+                            layout="@layout/item_hm_washer" />
+                    </LinearLayout>
+                </HorizontalScrollView>
+
+                <!-- Top brands -->
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="48dp"
+                    android:layout_marginTop="15dp"
+                    android:gravity="center_vertical"
+                    android:orientation="horizontal">
+                    <TextView
+                        android:layout_width="0dp"
+                        android:layout_weight="1"
+                        android:layout_height="wrap_content"
+                        android:text="@string/hm_top_brands"
+                        android:textSize="16sp"
+                        android:textStyle="bold"
+                        android:textColor="@color/hm_text" />
+
+                    <ImageButton
+                        android:id="@+id/hm_show_brands"
+                        android:layout_width="48dp"
+                        android:layout_height="48dp"
+                        android:background="?attr/selectableItemBackgroundBorderless"
+                        android:src="@drawable/hm_ic_arrow"
+                        android:contentDescription="@string/hm_view_all" />
+                </LinearLayout>
+
+                <HorizontalScrollView
+                    android:id="@+id/hm_brand_scroll"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:scrollbars="none"
+                    android:clipToPadding="false">
+                    <LinearLayout
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:orientation="horizontal">
+                        <com.google.android.material.card.MaterialCardView
+                            android:layout_width="94dp"
+                            android:layout_height="48dp"
+                            android:layout_marginEnd="10dp"
+                            app:cardCornerRadius="4dp"
+                            app:cardElevation="0dp"
+                            app:cardBackgroundColor="@color/hm_brand_bg"
+                            app:strokeWidth="0dp">
+                            <ImageView
+                                android:layout_width="match_parent"
+                                android:layout_height="match_parent"
+                                android:padding="6dp"
+                                android:src="@drawable/hm_hollister"
+                                android:scaleType="fitCenter"
+                                android:contentDescription="@string/hm_hollister_name" />
+                        </com.google.android.material.card.MaterialCardView>
+
+                        <com.google.android.material.card.MaterialCardView
+                            android:layout_width="94dp"
+                            android:layout_height="48dp"
+                            android:layout_marginEnd="10dp"
+                            app:cardCornerRadius="4dp"
+                            app:cardElevation="0dp"
+                            app:cardBackgroundColor="@color/hm_brand_bg"
+                            app:strokeWidth="0dp">
+                            <ImageView
+                                android:layout_width="match_parent"
+                                android:layout_height="match_parent"
+                                android:padding="6dp"
+                                android:src="@drawable/hm_chanel"
+                                android:scaleType="fitCenter"
+                                android:contentDescription="@string/hm_chanel_name" />
+                        </com.google.android.material.card.MaterialCardView>
+
+                        <com.google.android.material.card.MaterialCardView
+                            android:layout_width="94dp"
+                            android:layout_height="48dp"
+                            android:layout_marginEnd="10dp"
+                            app:cardCornerRadius="4dp"
+                            app:cardElevation="0dp"
+                            app:cardBackgroundColor="@color/hm_brand_bg"
+                            app:strokeWidth="0dp">
+                            <ImageView
+                                android:layout_width="match_parent"
+                                android:layout_height="match_parent"
+                                android:padding="6dp"
+                                android:src="@drawable/hm_prada"
+                                android:scaleType="fitCenter"
+                                android:contentDescription="@string/hm_prada_name" />
+                        </com.google.android.material.card.MaterialCardView>
+
+                        <com.google.android.material.card.MaterialCardView
+                            android:layout_width="94dp"
+                            android:layout_height="48dp"
+                            app:cardCornerRadius="4dp"
+                            app:cardElevation="0dp"
+                            app:cardBackgroundColor="@color/hm_brand_bg"
+                            app:strokeWidth="0dp">
+                            <ImageView
+                                android:layout_width="match_parent"
+                                android:layout_height="match_parent"
+                                android:padding="6dp"
+                                android:src="@drawable/hm_givenchy"
+                                android:scaleType="fitCenter"
+                                android:contentDescription="@string/hm_givenchy_name" />
+                        </com.google.android.material.card.MaterialCardView>
+                    </LinearLayout>
+                </HorizontalScrollView>
+
+                <!-- Exclusive beauty deals -->
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="48dp"
+                    android:layout_marginTop="15dp"
+                    android:gravity="center_vertical"
+                    android:orientation="horizontal">
+                    <TextView
+                        android:layout_width="0dp"
+                        android:layout_weight="1"
+                        android:layout_height="wrap_content"
+                        android:text="@string/hm_beauty_deals"
+                        android:textSize="16sp"
+                        android:textStyle="bold"
+                        android:textColor="@color/hm_text" />
+
+                    <ImageButton
+                        android:id="@+id/hm_show_deals"
+                        android:layout_width="48dp"
+                        android:layout_height="48dp"
+                        android:background="?attr/selectableItemBackgroundBorderless"
+                        android:src="@drawable/hm_ic_arrow"
+                        android:contentDescription="@string/hm_view_all" />
+                </LinearLayout>
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="horizontal">
+                    <FrameLayout
+                        android:layout_width="0dp"
+                        android:layout_weight="1"
+                        android:layout_height="104dp"
+                        android:layout_marginHorizontal="4dp">
+                        <com.google.android.material.card.MaterialCardView
+                            android:layout_width="match_parent"
+                            android:layout_height="70dp"
+                            app:cardCornerRadius="14dp"
+                            app:cardElevation="0dp"
+                            app:cardBackgroundColor="@color/hm_beauty_bg"
+                            app:strokeWidth="0dp">
+                            <ImageView
+                                android:layout_width="match_parent"
+                                android:layout_height="34dp"
+                                android:layout_marginTop="10dp"
+                                android:paddingHorizontal="8dp"
+                                android:src="@drawable/hm_revlon"
+                                android:scaleType="fitCenter"
+                                android:contentDescription="@string/hm_revlon_name" />
+                        </com.google.android.material.card.MaterialCardView>
+
+                        <TextView
+                            android:layout_width="52dp"
+                            android:layout_height="52dp"
+                            android:layout_gravity="bottom|center_horizontal"
+                            android:layout_marginBottom="5dp"
+                            android:background="@drawable/hm_badge_background"
+                            android:gravity="center"
+                            android:text="@string/hm_deal_10"
+                            android:textColor="@color/hm_white"
+                            android:textStyle="bold"
+                            android:textSize="10sp" />
+                    </FrameLayout>
+
+                    <FrameLayout
+                        android:layout_width="0dp"
+                        android:layout_weight="1"
+                        android:layout_height="104dp"
+                        android:layout_marginHorizontal="4dp">
+                        <com.google.android.material.card.MaterialCardView
+                            android:layout_width="match_parent"
+                            android:layout_height="70dp"
+                            app:cardCornerRadius="14dp"
+                            app:cardElevation="0dp"
+                            app:cardBackgroundColor="@color/hm_beauty_bg"
+                            app:strokeWidth="0dp">
+                            <ImageView
+                                android:layout_width="match_parent"
+                                android:layout_height="34dp"
+                                android:layout_marginTop="10dp"
+                                android:paddingHorizontal="8dp"
+                                android:src="@drawable/hm_lakme"
+                                android:scaleType="fitCenter"
+                                android:contentDescription="@string/hm_lakme_name" />
+                        </com.google.android.material.card.MaterialCardView>
+
+                        <TextView
+                            android:layout_width="52dp"
+                            android:layout_height="52dp"
+                            android:layout_gravity="bottom|center_horizontal"
+                            android:layout_marginBottom="5dp"
+                            android:background="@drawable/hm_badge_background"
+                            android:gravity="center"
+                            android:text="@string/hm_deal_20"
+                            android:textColor="@color/hm_white"
+                            android:textStyle="bold"
+                            android:textSize="10sp" />
+                    </FrameLayout>
+
+                    <FrameLayout
+                        android:layout_width="0dp"
+                        android:layout_weight="1"
+                        android:layout_height="104dp"
+                        android:layout_marginHorizontal="4dp">
+                        <com.google.android.material.card.MaterialCardView
+                            android:layout_width="match_parent"
+                            android:layout_height="70dp"
+                            app:cardCornerRadius="14dp"
+                            app:cardElevation="0dp"
+                            app:cardBackgroundColor="@color/hm_beauty_bg"
+                            app:strokeWidth="0dp">
+                            <ImageView
+                                android:layout_width="match_parent"
+                                android:layout_height="34dp"
+                                android:layout_marginTop="10dp"
+                                android:paddingHorizontal="8dp"
+                                android:src="@drawable/hm_garnier"
+                                android:scaleType="fitCenter"
+                                android:contentDescription="@string/hm_garnier_name" />
+                        </com.google.android.material.card.MaterialCardView>
+
+                        <TextView
+                            android:layout_width="52dp"
+                            android:layout_height="52dp"
+                            android:layout_gravity="bottom|center_horizontal"
+                            android:layout_marginBottom="5dp"
+                            android:background="@drawable/hm_badge_background"
+                            android:gravity="center"
+                            android:text="@string/hm_deal_15"
+                            android:textColor="@color/hm_white"
+                            android:textStyle="bold"
+                            android:textSize="10sp" />
+                    </FrameLayout>
+                </LinearLayout>
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="14dp"
+                    android:orientation="horizontal">
+                    <FrameLayout
+                        android:layout_width="0dp"
+                        android:layout_weight="1"
+                        android:layout_height="104dp"
+                        android:layout_marginHorizontal="4dp">
+                        <com.google.android.material.card.MaterialCardView
+                            android:layout_width="match_parent"
+                            android:layout_height="70dp"
+                            app:cardCornerRadius="14dp"
+                            app:cardElevation="0dp"
+                            app:cardBackgroundColor="@color/hm_beauty_bg"
+                            app:strokeWidth="0dp">
+                            <ImageView
+                                android:layout_width="match_parent"
+                                android:layout_height="34dp"
+                                android:layout_marginTop="10dp"
+                                android:paddingHorizontal="8dp"
+                                android:src="@drawable/hm_maybelline"
+                                android:scaleType="fitCenter"
+                                android:contentDescription="@string/hm_maybelline_name" />
+                        </com.google.android.material.card.MaterialCardView>
+
+                        <TextView
+                            android:layout_width="52dp"
+                            android:layout_height="52dp"
+                            android:layout_gravity="bottom|center_horizontal"
+                            android:layout_marginBottom="5dp"
+                            android:background="@drawable/hm_badge_background"
+                            android:gravity="center"
+                            android:text="@string/hm_deal_5"
+                            android:textColor="@color/hm_white"
+                            android:textStyle="bold"
+                            android:textSize="10sp" />
+                    </FrameLayout>
+
+                    <FrameLayout
+                        android:layout_width="0dp"
+                        android:layout_weight="1"
+                        android:layout_height="104dp"
+                        android:layout_marginHorizontal="4dp">
+                        <com.google.android.material.card.MaterialCardView
+                            android:layout_width="match_parent"
+                            android:layout_height="70dp"
+                            app:cardCornerRadius="14dp"
+                            app:cardElevation="0dp"
+                            app:cardBackgroundColor="@color/hm_beauty_bg"
+                            app:strokeWidth="0dp">
+                            <ImageView
+                                android:layout_width="match_parent"
+                                android:layout_height="34dp"
+                                android:layout_marginTop="10dp"
+                                android:paddingHorizontal="8dp"
+                                android:src="@drawable/hm_clinique"
+                                android:scaleType="fitCenter"
+                                android:contentDescription="@string/hm_clinique_name" />
+                        </com.google.android.material.card.MaterialCardView>
+
+                        <TextView
+                            android:layout_width="52dp"
+                            android:layout_height="52dp"
+                            android:layout_gravity="bottom|center_horizontal"
+                            android:layout_marginBottom="5dp"
+                            android:background="@drawable/hm_badge_background"
+                            android:gravity="center"
+                            android:text="@string/hm_deal_clinique"
+                            android:textColor="@color/hm_white"
+                            android:textStyle="bold"
+                            android:textSize="10sp" />
+                    </FrameLayout>
+
+                    <FrameLayout
+                        android:layout_width="0dp"
+                        android:layout_weight="1"
+                        android:layout_height="104dp"
+                        android:layout_marginHorizontal="4dp">
+                        <com.google.android.material.card.MaterialCardView
+                            android:layout_width="match_parent"
+                            android:layout_height="70dp"
+                            app:cardCornerRadius="14dp"
+                            app:cardElevation="0dp"
+                            app:cardBackgroundColor="@color/hm_beauty_bg"
+                            app:strokeWidth="0dp">
+                            <ImageView
+                                android:layout_width="match_parent"
+                                android:layout_height="34dp"
+                                android:layout_marginTop="10dp"
+                                android:paddingHorizontal="8dp"
+                                android:src="@drawable/hm_sugar"
+                                android:scaleType="fitCenter"
+                                android:contentDescription="@string/hm_sugar_name" />
+                        </com.google.android.material.card.MaterialCardView>
+
+                        <TextView
+                            android:layout_width="52dp"
+                            android:layout_height="52dp"
+                            android:layout_gravity="bottom|center_horizontal"
+                            android:layout_marginBottom="5dp"
+                            android:background="@drawable/hm_badge_background"
+                            android:gravity="center"
+                            android:text="@string/hm_deal_60"
+                            android:textColor="@color/hm_white"
+                            android:textStyle="bold"
+                            android:textSize="10sp" />
+                    </FrameLayout>
+                </LinearLayout>
+            </LinearLayout>
+        </androidx.core.widget.NestedScrollView>
+
+    </androidx.constraintlayout.widget.ConstraintLayout>
+</androidx.constraintlayout.widget.ConstraintLayout>
