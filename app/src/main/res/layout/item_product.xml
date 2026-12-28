@@ -1,0 +1,128 @@
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical"
+    android:layout_margin="@dimen/shop_7"
+    android:background="@drawable/bg_product"
+    android:elevation="@dimen/shop_1"
+    >
+    <FrameLayout
+        android:layout_width="match_parent"
+        android:layout_height="@dimen/shop_140">
+        <ImageView
+            android:id="@+id/photo"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:padding="@dimen/shop_5" />
+        <ImageView
+            android:id="@+id/heart"
+            android:layout_width="@dimen/shop_42"
+            android:layout_height="@dimen/shop_42"
+            android:src="@drawable/ic_shop_heart"
+            android:padding="@dimen/shop_11"
+            android:contentDescription="@string/favorites" />
+        <ImageView
+            android:id="@+id/sale"
+            android:layout_width="@dimen/shop_66"
+            android:layout_height="@dimen/shop_66"
+            android:src="@drawable/shop_ribbon"
+            android:layout_gravity="end" />
+        <TextView
+            android:id="@+id/discount"
+            android:layout_width="@dimen/shop_62"
+            android:layout_height="@dimen/shop_24"
+            android:textSize="@dimen/shop_text_11"
+            android:textColor="@color/paper"
+            android:rotation="45"
+            android:layout_gravity="end"
+            android:layout_marginTop="@dimen/shop_10"
+            android:layout_marginEnd="@dimen/shop_shift"
+            android:gravity="center"
+            android:textStyle="bold" />
+    </FrameLayout>
+    <TextView
+        android:id="@+id/name"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:textSize="@dimen/shop_text_14"
+        android:textColor="@color/ink"
+        android:layout_gravity="center"
+        android:maxLines="1"
+        android:ellipsize="end" />
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="@dimen/shop_42"
+        android:paddingHorizontal="@dimen/shop_10"
+        android:gravity="center_vertical">
+        <TextView
+            android:id="@+id/price"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:textSize="@dimen/shop_text_14"
+            android:textColor="@color/ink"
+            android:layout_weight="1"
+            android:textStyle="bold" />
+        <TextView
+            android:id="@+id/rating"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:textSize="@dimen/shop_text_12"
+            android:textColor="@color/rose" />
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="@string/star"
+            android:textSize="@dimen/shop_text_16"
+            android:textColor="@color/gold"
+            android:layout_marginStart="@dimen/shop_4" />
+    </LinearLayout>
+    <FrameLayout
+        android:layout_width="match_parent"
+        android:layout_height="@dimen/shop_40"
+        android:layout_marginHorizontal="@dimen/shop_9"
+        android:layout_marginBottom="@dimen/shop_10">
+        <TextView
+            android:id="@+id/add"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:text="@string/add_cart"
+            android:textSize="@dimen/shop_text_13"
+            android:textColor="@color/orange_dark"
+            android:gravity="center"
+            android:background="@drawable/shop_outline" />
+        <LinearLayout
+            android:id="@+id/controls"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:gravity="center_vertical">
+            <TextView
+                android:id="@+id/minus"
+                android:layout_width="@dimen/shop_40"
+                android:layout_height="@dimen/shop_40"
+                android:text="@string/minus_sign"
+                android:textSize="@dimen/shop_text_20"
+                android:textColor="@color/paper"
+                android:gravity="center"
+                android:background="@drawable/bg_button_minus"
+                android:contentDescription="@string/minus" />
+            <TextView
+                android:id="@+id/count"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:textSize="@dimen/shop_text_15"
+                android:textColor="@color/aqua_dark"
+                android:gravity="center"
+                android:layout_weight="1" />
+            <TextView
+                android:id="@+id/plus"
+                android:layout_width="@dimen/shop_40"
+                android:layout_height="@dimen/shop_40"
+                android:text="@string/plus_sign"
+                android:textSize="@dimen/shop_text_20"
+                android:textColor="@color/paper"
+                android:gravity="center"
+                android:background="@drawable/bg_button_plus"
+                android:contentDescription="@string/plus" />
+        </LinearLayout>
+    </FrameLayout>
+</LinearLayout>

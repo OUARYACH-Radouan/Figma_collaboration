@@ -1,0 +1,53 @@
+<resources>
+    <integer name="columns">2</integer>
+    <integer name="order_amount">123</integer>
+    <integer name="order_discount">10</integer>
+
+<array name="catalog">
+        <item>@array/berries_data</item>
+        <item>@array/chips_data</item>
+        <item>@array/chair_data</item>
+        <item>@array/washer_data</item>
+    </array>
+    <!-- Name, image, category, price, rating, discount, initial quantity, favorite -->
+    <array name="berries_data">
+        <item>@string/strawberries</item>
+        <item>@drawable/shop_strawberries</item>
+        <item>@string/food</item>
+        <item>10</item>
+        <item>4.8</item>
+        <item>5</item>
+        <item>2</item>
+        <item>false</item>
+    </array>
+    <array name="chips_data">
+        <item>@string/chips</item>
+        <item>@drawable/shop_chips</item>
+        <item>@string/food</item>
+        <item>12</item>
+        <item>4.8</item>
+        <item>0</item>
+        <item>0</item>
+        <item>false</item>
+    </array>
+    <array name="chair_data">
+        <item>@string/chair</item>
+        <item>@drawable/shop_chair</item>
+        <item>@string/living</item>
+        <item>850</item>
+        <item>4.7</item>
+        <item>0</item>
+        <item>0</item>
+        <item>true</item>
+    </array>
+    <array name="washer_data">
+        <item>@string/washer</item>
+        <item>@drawable/shop_washer</item>
+        <item>@string/living</item>
+        <item>1250</item>
+        <item>4.6</item>
+        <item>0</item>
+        <item>0</item>
+        <item>true</item>
+    </array>
+</resources>

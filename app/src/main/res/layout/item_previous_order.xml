@@ -1,0 +1,111 @@
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/orderCard"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:background="@drawable/bg_order"
+    android:layout_margin="@dimen/shop_8"
+    android:elevation="@dimen/shop_5">
+    <LinearLayout
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:layout_weight="1"
+        android:padding="@dimen/shop_12">
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="@string/delivered"
+            android:textSize="@dimen/shop_text_11"
+            android:textColor="@color/aqua_dark"
+            android:textStyle="bold" />
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="@string/date"
+            android:textSize="@dimen/shop_text_11"
+            android:textColor="@color/ink" />
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="@dimen/shop_58"
+            android:background="@drawable/shop_strip"
+            android:layout_marginVertical="@dimen/shop_7"
+            android:gravity="center_vertical">
+            <ImageView
+                android:layout_width="0dp"
+                android:layout_height="match_parent"
+                android:src="@drawable/shop_avocado"
+                android:layout_weight="1"
+                android:padding="@dimen/shop_4" />
+            <ImageView
+                android:layout_width="0dp"
+                android:layout_height="match_parent"
+                android:src="@drawable/shop_pizza"
+                android:layout_weight="1"
+                android:padding="@dimen/shop_4" />
+            <ImageView
+                android:layout_width="0dp"
+                android:layout_height="match_parent"
+                android:src="@drawable/shop_juice"
+                android:layout_weight="1"
+                android:padding="@dimen/shop_4" />
+            <TextView
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:text="@string/more"
+                android:textSize="@dimen/shop_text_12"
+                android:textColor="@color/ink"
+                android:layout_weight="1"
+                android:gravity="center" />
+        </LinearLayout>
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:gravity="center_vertical">
+            <LinearLayout
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:layout_weight="1">
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="@string/order_id"
+                    android:textSize="@dimen/shop_text_11"
+                    android:textColor="@color/ink" />
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:id="@+id/orderTotal"
+                    android:textSize="@dimen/shop_text_15"
+                    android:textColor="@color/ink"
+                    android:textStyle="bold"
+                    android:layout_marginTop="@dimen/shop_5" />
+            </LinearLayout>
+            <TextView
+                android:id="@+id/repeatOrder"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="@string/repeat_order"
+                android:textSize="@dimen/shop_text_12"
+                android:textColor="@color/paper"
+                android:textStyle="bold"
+                android:background="@drawable/bg_button_plus"
+                android:paddingHorizontal="@dimen/shop_12"
+                android:paddingVertical="@dimen/shop_12" />
+        </LinearLayout>
+    </LinearLayout>
+    <FrameLayout
+        android:layout_width="@dimen/shop_32"
+        android:layout_height="match_parent"
+        android:background="@drawable/shop_offer">
+        <TextView
+            android:layout_width="@dimen/shop_158"
+            android:layout_height="@dimen/shop_32"
+            android:id="@+id/orderOffer"
+            android:textSize="@dimen/shop_text_10"
+            android:textColor="@color/paper"
+            android:rotation="-90"
+            android:layout_gravity="center"
+            android:gravity="center" />
+    </FrameLayout>
+</LinearLayout>

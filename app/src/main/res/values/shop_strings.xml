@@ -1,0 +1,34 @@
+<resources>
+    <string name="previous">Previous Order</string>
+    <string name="popular">Popular Deals</string>
+    <string name="delivered">Delivered</string>
+    <string name="date">On Wed, 27 Jul 2022</string>
+    <string name="more">+5\nMore</string>
+    <string name="order_id">Order ID: #28292999</string>
+    <string name="total">Final Total : \u20B9 %1$d</string>
+    <string name="repeat_order">Order Again</string>
+    <string name="offer">Order Again &amp; Get Flat %1$d%% OFF</string>
+    <string name="categories">Categories</string>
+    <string name="favorites">Favorites</string>
+    <string name="add_cart">Add to cart</string>
+    <string name="plus">Increase quantity</string>
+    <string name="minus">Decrease quantity</string>
+    <string name="plus_sign">+</string>
+    <string name="minus_sign">\u2212</string>
+    <string name="star">\u2605</string>
+    <string name="strawberries">Strawberries</string>
+    <string name="chips">Fried Chips</string>
+    <string name="chair">Armchair</string>
+    <string name="washer">Washing Machine</string>
+    <string name="price">\u20B9 %1$d</string>
+    <string name="sale">%1$d%% OFF</string>
+    <string name="food">Food</string>
+    <string name="living">Home essentials</string>
+    <string name="all_deals">All deals</string>
+    <string name="previous_items">Avocado, pizza, juice + 5 more\n\u20B9 %1$.2f</string>
+    <string name="again">Previous order \u00b7 %1$d%% off</string>
+    <string name="confirm">Add order to cart</string>
+    <string name="remove_order">Remove order</string>
+    <string name="remove_fav">Remove from favorites</string>
+    <string name="add_fav">Add to favorites</string>
+</resources>

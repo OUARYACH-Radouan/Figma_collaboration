@@ -1,0 +1,51 @@
+<androidx.core.widget.NestedScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/scroll"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/paper">
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:paddingHorizontal="@dimen/shop_20"
+        android:paddingTop="@dimen/shop_22"
+        android:paddingBottom="@dimen/shop_20">
+        <TextView
+            android:id="@+id/previousTitle"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="@string/previous"
+            android:textSize="@dimen/shop_text_18"
+            android:textColor="@color/ink"
+            android:textStyle="bold"
+            android:layout_marginStart="@dimen/shop_8"
+            android:layout_marginBottom="@dimen/shop_12" />
+        <include layout="@layout/item_previous_order" />
+        <LinearLayout
+            android:id="@+id/dealsHeader"
+            android:layout_width="match_parent"
+            android:layout_height="@dimen/shop_58"
+            android:gravity="center_vertical"
+            android:paddingHorizontal="@dimen/shop_8">
+            <TextView
+                android:id="@+id/heading"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:text="@string/popular"
+                android:textSize="@dimen/shop_text_18"
+                android:textColor="@color/ink"
+                android:textStyle="bold"
+                android:layout_weight="1" />
+            <ImageView
+                android:id="@+id/arrow"
+                android:layout_width="@dimen/shop_22"
+                android:layout_height="@dimen/shop_22"
+                android:src="@drawable/ic_shop_arrow" />
+        </LinearLayout>
+        <androidx.recyclerview.widget.RecyclerView
+            android:id="@+id/products"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:nestedScrollingEnabled="false" />
+    </LinearLayout>
+</androidx.core.widget.NestedScrollView>
