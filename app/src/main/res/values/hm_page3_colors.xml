@@ -2,15 +2,15 @@
 <resources>
     <color name="hm_canvas">#13C0F1</color>
     <color name="hm_surface">#DAFBFF</color>
-    <color name="hm_card">#D9F8FF</color>
-    <color name="hm_image_bg">#CEEEFF</color>
-    <color name="hm_brand_bg">#C8E6FF</color>
-    <color name="hm_beauty_bg">#D3F3FF</color>
+    <color name="hm_card">#FFFFFF</color>
+    <color name="hm_image_bg">#F2F4F7</color>
+    <color name="hm_brand_bg">#F2F4F7</color>
+    <color name="hm_beauty_bg">#F4F6F8</color>
     <color name="hm_text">#11264B</color>
     <color name="hm_black">#111928</color>
     <color name="hm_cyan">#0DC1F3</color>
     <color name="hm_pink">#FF5688</color>
     <color name="hm_orange">#FF9F40</color>
-    <color name="hm_nav">#A5BFFF</color>
+    <color name="hm_nav">#BDBFC3</color>
     <color name="hm_white">#FFFFFF</color>
 </resources>

@@ -3,7 +3,7 @@
     xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto"
     xmlns:tools="http://schemas.android.com/tools"
     android:id="@+id/hm_root" android:layout_width="match_parent" android:layout_height="match_parent"
-    android:background="@color/hm_surface" tools:context=".PageThreeActivity">
+    android:background="@color/hm_white" tools:context=".PageThreeActivity">
 
     <androidx.constraintlayout.widget.ConstraintLayout android:id="@+id/hm_surface"
         android:layout_width="0dp" android:layout_height="0dp"
@@ -49,9 +49,7 @@
                                         android:layout_margin="12dp"
                                         android:contentDescription="@string/hm_chair_name"
                                         android:scaleType="fitCenter"
-                                        android:src="@drawable/hm_chair"
-                                        android:tint="#D9F3FF"
-                                        android:tintMode="multiply" />
+                                        android:src="@drawable/hm_chair" />
 
                                     <ImageButton
                                         android:id="@+id/hm_fav_chair"
@@ -117,7 +115,7 @@
                                     android:textAllCaps="false"
                                     android:textColor="@color/hm_orange"
                                     android:textSize="13sp"
-                                    app:backgroundTint="@color/hm_surface"
+                                    app:backgroundTint="@color/hm_white"
                                     app:cornerRadius="12dp"
                                     app:strokeColor="@color/hm_orange"
                                     app:strokeWidth="1dp" />
@@ -183,11 +181,9 @@
                             <ImageView
                                 android:layout_width="match_parent"
                                 android:layout_height="match_parent"
-                                android:padding="4dp"
+                                android:padding="6dp"
                                 android:src="@drawable/hm_hollister"
-                                android:scaleType="centerCrop"
-                                android:tint="@color/hm_brand_bg"
-                                android:tintMode="multiply"
+                                android:scaleType="fitCenter"
                                 android:contentDescription="@string/hm_hollister_name" />
                         </com.google.android.material.card.MaterialCardView>
 
@@ -202,11 +198,9 @@
                             <ImageView
                                 android:layout_width="match_parent"
                                 android:layout_height="match_parent"
-                                android:padding="4dp"
+                                android:padding="6dp"
                                 android:src="@drawable/hm_chanel"
-                                android:scaleType="centerCrop"
-                                android:tint="@color/hm_brand_bg"
-                                android:tintMode="multiply"
+                                android:scaleType="fitCenter"
                                 android:contentDescription="@string/hm_chanel_name" />
                         </com.google.android.material.card.MaterialCardView>
 
@@ -221,11 +215,9 @@
                             <ImageView
                                 android:layout_width="match_parent"
                                 android:layout_height="match_parent"
-                                android:padding="4dp"
+                                android:padding="6dp"
                                 android:src="@drawable/hm_prada"
-                                android:scaleType="centerCrop"
-                                android:tint="@color/hm_brand_bg"
-                                android:tintMode="multiply"
+                                android:scaleType="fitCenter"
                                 android:contentDescription="@string/hm_prada_name" />
                         </com.google.android.material.card.MaterialCardView>
 
@@ -239,10 +231,9 @@
                             <ImageView
                                 android:layout_width="match_parent"
                                 android:layout_height="match_parent"
+                                android:padding="6dp"
                                 android:src="@drawable/hm_givenchy"
-                                android:scaleType="centerCrop"
-                                android:tint="@color/hm_brand_bg"
-                                android:tintMode="multiply"
+                                android:scaleType="fitCenter"
                                 android:contentDescription="@string/hm_givenchy_name" />
                         </com.google.android.material.card.MaterialCardView>
                     </LinearLayout>

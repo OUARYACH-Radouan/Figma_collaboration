@@ -46,10 +46,16 @@ abstract class HyperMartActivity(@param:LayoutRes private val pageLayout: Int) :
                 ))
             }
         }
+        findViewById<View>(R.id.hm_nav_favorites).setOnClickListener {
+            if (this !is HomeActivity) {
+                startActivity(Intent(this, HomeActivity::class.java).addFlags(
+                    Intent.FLAG_ACTIVITY_CLEAR_TOP or Intent.FLAG_ACTIVITY_SINGLE_TOP
+                ))
+            }
+        }
         findViewById<View>(R.id.hm_cart).setOnClickListener { openCart() }
         for ((button, label) in listOf(
             R.id.hm_nav_categories to R.string.hm_categories,
-            R.id.hm_nav_favorites to R.string.hm_favorites,
             R.id.hm_nav_profile to R.string.hm_profile
         )) {
             findViewById<View>(button).setOnClickListener {
